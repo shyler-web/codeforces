@@ -2,7 +2,7 @@
 
 **Goal:** Build consistent speed, clean invariants, and zero-WA discipline up to a 1200+ Codeforces rating. After completing v1, move to v2 (1200 → 1400+).
 
-**Progress as of 2026-12-17:** 6 of 37 listed problems solved.
+**Progress as of 2026-12-17:** 7 of 38 listed problems solved.
 
 ## Workflow & Environment Checklist
 
@@ -16,7 +16,7 @@
   2. Newline placement (`cout << "\n";` outside the inner loop, inside `while (t--)`)
   3. Run all sample test cases together in one paste before submitting
 
-## Completed Foundation (6 Solved)
+## Completed Foundation (7 Solved)
 
 - [x] [**CF 1901A**](https://codeforces.com/problemset/problem/1901/A) — *Line Trip* (800). [C++](../../800/1901a.cpp)
 - [x] [**CF 1883B**](https://codeforces.com/problemset/problem/1883/B) — *Chemistry* (900). [C++](../../900/1883B.cpp)
@@ -24,6 +24,7 @@
 - [x] [**CF 1913B**](https://codeforces.com/problemset/problem/1913/B) — *Swap and Delete* (1000). [C++](../../1000/1913b.cpp)
 - [x] [**CF 1883C**](https://codeforces.com/problemset/problem/1883/C) — *Raspberries* (1000). [C++](../../1000/1883C.cpp)
 - [x] [**CF 2297A**](https://codeforces.com/problemset/problem/2297/A) — *Insert a Number* (Round 1141, Div. 2). [C++](../../unrated/2297A.cpp)
+- [x] [**CF 1878A**](https://codeforces.com/problemset/problem/1878/A) — *How Much Does Daytona Cost?* (800). [C++](../../800/1878A.cpp)
 
 ## Phase 1: Speed & Clean Math (800–900) — 6 Problems
 
