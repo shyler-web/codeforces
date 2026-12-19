@@ -2,12 +2,13 @@
 
 **Goal:** Build consistent speed, clean invariants, and zero-WA discipline up to a 1200+ Codeforces rating. After completing v1, move to v2 (1200 → 1400+).
 
-**Progress as of 2026-12-18:** 9 of 38 listed problems solved.
+**Progress as of 2026-12-19:** 11 of 38 listed problems solved.
 
 ## Workflow & Environment Checklist
 
 - **5-Line Header Notation:** `//vars=`, `//constr=`, `//rep=`, `//inv=>`, `//flow=`, `//nops=`, `//nint=`
 - **Compiler Flags:** `-D_GLIBCXX_DEBUG -Wall -Wextra`
+- [Choosing between `int` and `long long`](notes/integer-width.md)
 - **Core Helpers**
   - Saturating subtraction: `need -| have` → `max(0, need - have)`
   - Modulo gap: `gap(a, k) = (k - a % k) % k`
@@ -43,8 +44,8 @@
 
 - [x] [**CF 1876A**](https://codeforces.com/problemset/problem/1876/A) — *Helmets in Night Light* (1000) — sort + greedy cost minimization. [C++](../../1000/1876A.cpp) · [Notes](../../1000/1876A.md)
 - [x] [**CF 1859B**](https://codeforces.com/problemset/problem/1859/B) — *Olya and Game with Arrays* (1000) — competing minimums swap. **Accepted (AC).** [C++](../../1000/1859B.cpp) · [Notes](../../1000/1859B.md)
-- [ ] [**CF 1849B**](https://codeforces.com/problemset/problem/1849/B) — *Monsters* (1000) — modulo gap `gap(a, k)` + custom sort
-- [ ] [**CF 1840C**](https://codeforces.com/problemset/problem/1840/C) — *Ski Resort* (1000) — consecutive blocks + combinatorics
+- [x] [**CF 1849B**](https://codeforces.com/problemset/problem/1849/B) — *Monsters* (1000) — effective remainder + mixed-order pair sort. **Ready for AC.** [C++](../../1000/1849B.cpp) · [Notes](../../1000/1849B.md)
+- [x] [**CF 1840C**](https://codeforces.com/problemset/problem/1840/C) — *Ski Resort* (1000) — consecutive blocks + combinatorics. **Ready for AC.** [C++](../../1000/1840C.cpp) · [Notes](../../1000/1840C.md)
 - [ ] [**CF 1831B**](https://codeforces.com/problemset/problem/1831/B) — *Array Merging* (1000) — max streak per value across two arrays
 - [ ] [**CF 1791D**](https://codeforces.com/problemset/problem/1791/D) — *Distinct Split* (1000) — prefix/suffix distinct counts
 - [ ] [**CF 1765M**](https://codeforces.com/problemset/problem/1765/M) — *Minimum LCM* (1000) — divisor search up to `sqrt(n)`
