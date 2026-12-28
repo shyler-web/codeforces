@@ -2,7 +2,7 @@
 
 **Goal:** Build consistent speed, clean invariants, and zero-WA discipline up to a 1200+ Codeforces rating. After completing v1, move to v2 (1200 → 1400+).
 
-**Progress as of 2026-12-27:** 14 of 38 listed problems solved.
+**Progress as of 2026-12-28:** 15 of 38 listed problems solved.
 
 ## Workflow & Environment Checklist
 
@@ -51,7 +51,7 @@
 - [x] [**CF 1791D**](https://codeforces.com/problemset/problem/1791/D) — *Distinct Split* (1000) — prefix/suffix distinct counts. **Ready for AC.** [C++](../../1000/1791D.cpp) · [Notes](../../1000/1791D.md)
 - [ ] [**CF 1765M**](https://codeforces.com/problemset/problem/1765/M) — *Minimum LCM* (1000) — divisor search up to `sqrt(n)`
 - [x] [**CF 1744C**](https://codeforces.com/problemset/problem/1744/C) — *Traffic Light* (1000) — circular array / reverse scan. [C++](../../1000/1744C.cpp) · [Notes](../../1000/1744C.md)
-- [ ] [**CF 1725B**](https://codeforces.com/problemset/problem/1725/B) — *Basketball Together* (1000) — two pointers + greedy ceiling division
+- [x] [**CF 1725B**](https://codeforces.com/problemset/problem/1725/B) — *Basketball Together* (1000) — strongest leader + weakest fillers. [C++](../../1000/1725B.cpp) · [Notes](../../1000/1725B.md)
 - [ ] [**CF 1715B**](https://codeforces.com/problemset/problem/1715/B) — *Beautiful Array* (1000) — constructive bounds + remainder distribution
 
 ## Phase 3: Search, Pointers & Precomputation (1100) — 8 Problems
