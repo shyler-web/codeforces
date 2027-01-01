@@ -2,12 +2,12 @@
 
 **Goal:** Build consistent speed, clean invariants, and zero-WA discipline up to a 1200+ Codeforces rating. After completing v1, move to v2 (1200 → 1400+).
 
-**Progress as of 2026-12-28:** 15 of 38 listed problems solved.
+**Progress as of 2027-01-01:** 16 of 38 listed problems solved.
 
 ## Workflow & Environment Checklist
 
 - **5-Line Header Notation:** `//vars=`, `//constr=`, `//rep=`, `//inv=>`, `//flow=`, `//nops=`, `//nint=`
-- **Directional scans.** `s[->]` goes from `0` to `len - 1`, and `s[<-]` goes from `len - 1` to `0`. Use `s[l->r]` or `s[r<-l]` for inclusive slices.
+- **Directional scans.** `s[->]` and `a[->]` go from `0` to `len - 1`. `s[<-]` and `a[<-]` go from `len - 1` to `0`. Use `s[l->r]` or `s[r<-l]` for inclusive slices.
 - **Compiler Flags:** `-D_GLIBCXX_DEBUG -Wall -Wextra`
 - [Choosing between `int` and `long long`](notes/integer-width.md)
 - **Core Helpers**
@@ -52,7 +52,7 @@
 - [ ] [**CF 1765M**](https://codeforces.com/problemset/problem/1765/M) — *Minimum LCM* (1000) — divisor search up to `sqrt(n)`
 - [x] [**CF 1744C**](https://codeforces.com/problemset/problem/1744/C) — *Traffic Light* (1000) — circular array / reverse scan. [C++](../../1000/1744C.cpp) · [Notes](../../1000/1744C.md)
 - [x] [**CF 1725B**](https://codeforces.com/problemset/problem/1725/B) — *Basketball Together* (1000) — strongest leader + weakest fillers. [C++](../../1000/1725B.cpp) · [Notes](../../1000/1725B.md)
-- [ ] [**CF 1715B**](https://codeforces.com/problemset/problem/1715/B) — *Beautiful Array* (1000) — constructive bounds + remainder distribution
+- [x] [**CF 1715B**](https://codeforces.com/problemset/problem/1715/B) — *Beautiful Array* (1000) — constructive bounds + remainder distribution. [C++](../../1000/1715B.cpp) · [Notes](../../1000/1715B.md)
 
 ## Phase 3: Search, Pointers & Precomputation (1100) — 8 Problems
 
